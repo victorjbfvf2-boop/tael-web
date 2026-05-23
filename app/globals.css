@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7fbff;
+  --foreground: #10243f;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+::selection {
+  background: #67e8f9;
+  color: #10243f;
+}
+
+.section-shell {
+  width: min(1120px, calc(100% - 32px));
+  margin-inline: auto;
+}
+
+.premium-shadow {
+  box-shadow: 0 22px 70px rgba(16, 36, 63, 0.12);
+}
